@@ -1,0 +1,42 @@
+THIRD-PARTY SOFTWARE AND OPEN-SOURCE LICENCES
+
+This distribution contains compiled Windows binaries of Project Chrono 10.0.0 and PyChrono, built for 64-bit Python 3.12.
+
+PROJECT CHRONO
+
+Project Chrono 10.0.0
+Source: https://github.com/projectchrono/chrono/releases/tag/10.0.0
+
+The Chrono source code used for this build is unmodified.
+Project Chrono is distributed under the BSD 3-Clause licence.
+The applicable copyright notices, licence conditions and disclaimer are included in the accompanying licenses/Chrono directory.
+
+EIGEN
+
+Version: 5.0.1
+Source: https://gitlab.com/libeigen/eigen
+
+Eigen is primarily distributed under the Mozilla Public License 2.0 (MPL-2.0). Certain individual files contain third-party contributions under other licences, including BSD and other MPL-compatible licences.
+
+The Eigen source files used in this build are unmodified.
+The applicable original licence files are included in licenses/Eigen.
+
+SPECTRA
+
+Source: https://github.com/yixuan/spectra
+Source revision: c4775ea4f2bbb10f95d4c4c4b7554f6ebcf0e9e7
+
+The Spectra source files used in this build are unmodified.
+Spectra is distributed under the Mozilla Public License 2.0 (MPL-2.0).
+
+The original licence is included in licenses/Spectra.
+
+SOURCE CODE AVAILABILITY
+
+The corresponding source code for the MPL-licensed components is available from:
+
+https://github.com/jmulx/chrono
+
+The source repository includes the corresponding Eigen and Spectra source files and their applicable licence notices.
+
+The proprietary application and other independent components are not licensed under the MPL merely because they are distributed alongside these components.
