@@ -22,9 +22,17 @@ The applicable original licence files are included in this distribution.
 
 ### Spectra
 
+Spectra is an open-source C++ library for large-scale eigenvalue problems.
+
+The source code used in this distribution was obtained from the official Spectra repository:
+
+https://github.com/yixuan/spectra
+
+Source revision: c4775ea4f2bbb10f95d4c4c4b7554f6ebcf0e9e7
+
 Spectra is distributed under the Mozilla Public License 2.0 (MPL-2.0).
 
-The original licence is included in this distribution.
+The original licence is included in this distribution. The source files are unmodified.
 
 ## Source Code Availability
 
