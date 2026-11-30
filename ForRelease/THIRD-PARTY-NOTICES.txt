@@ -21,6 +21,14 @@ Eigen is primarily distributed under the Mozilla Public License 2.0 (MPL-2.0). C
 The Eigen source files used in this build are unmodified.
 The applicable original licence files are included in licenses/Eigen.
 
+OPENCRG
+source: https://github.com/hlrs-vis/opencrg/archive/refs/tags/v1.1.2.zip 
+
+OpenCRG is distributed under Apache 2.0 licence 
+
+The source used in this build is unmodified.
+The applicable original license files are included in licences/OpenCRG
+
 SPECTRA
 
 Source: https://github.com/yixuan/spectra
